@@ -1,0 +1,94 @@
+/* ====== Tổng thể ====== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 90%;
+    color: #333;
+    background: linear-gradient(135deg, #f7f9fa, #e0f7f6);
+    margin: 2em auto;
+    width: 420px;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 128, 128, 0.15);
+}
+
+/* ====== Tiêu đề ====== */
+h1 {
+    font-size: 150%;
+    color: #008080;
+    text-align: center;
+    margin-bottom: 1em;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-size: 120%;
+    color: #006666;
+    margin-bottom: 0.8em;
+    border-bottom: 2px solid #00b3b3;
+    padding-bottom: 0.2em;
+}
+
+/* ====== Nhãn và ô nhập ====== */
+label {
+    display: block;
+    font-weight: 600;
+    color: #004d4d;
+    margin-bottom: 0.4em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 0.6em 0.8em;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+    box-sizing: border-box;
+    background-color: #fff;
+    margin-bottom: 1em;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #00a3a3;
+    box-shadow: 0 0 5px rgba(0, 128, 128, 0.3);
+}
+
+/* ====== Nút bấm ====== */
+button,
+input[type="submit"] {
+    background-color: #009999;
+    color: white;
+    border: none;
+    padding: 0.6em 1.2em;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    width: 100%;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #007f7f;
+}
+
+/* ====== Thẻ span thông báo ====== */
+span {
+    display: block;
+    color: #cc0000;
+    font-size: 0.9em;
+    margin-bottom: 0.5em;
+}
+
+/* ====== Tiện ích ====== */
+.pad_top {
+    padding-top: 0.25em;
+}
+.margin_left {
+    margin-left: 0.5em;
+}
